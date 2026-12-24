@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict 0D3WdFcrWc5CEHVfsFHRwtVOzdqqaEpmKnzf0BSwVuf0T0Ydtyrlt8a6o6UADjq
+-- \restrict o6ETJ699fMZgW088SkR29wZdH109DAl6zq25GDar9wLB7JJdcnbddqtCP4cgJhh
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12
@@ -584,14 +584,6 @@ COPY "storage"."buckets_analytics" ("name", "type", "format", "created_at", "upd
 
 
 --
--- Data for Name: buckets_vectors; Type: TABLE DATA; Schema: storage; Owner: supabase_storage_admin
---
-
-COPY "storage"."buckets_vectors" ("id", "type", "created_at", "updated_at") FROM stdin;
-\.
-
-
---
 -- Data for Name: objects; Type: TABLE DATA; Schema: storage; Owner: supabase_storage_admin
 --
 
@@ -616,14 +608,6 @@ COPY "storage"."s3_multipart_uploads_parts" ("id", "upload_id", "size", "part_nu
 
 
 --
--- Data for Name: vector_indexes; Type: TABLE DATA; Schema: storage; Owner: supabase_storage_admin
---
-
-COPY "storage"."vector_indexes" ("id", "name", "bucket_id", "data_type", "dimension", "distance_metric", "metadata_configuration", "created_at", "updated_at") FROM stdin;
-\.
-
-
---
 -- Name: refresh_tokens_id_seq; Type: SEQUENCE SET; Schema: auth; Owner: supabase_auth_admin
 --
 
@@ -634,6 +618,6 @@ SELECT pg_catalog.setval('"auth"."refresh_tokens_id_seq"', 69, true);
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict 0D3WdFcrWc5CEHVfsFHRwtVOzdqqaEpmKnzf0BSwVuf0T0Ydtyrlt8a6o6UADjq
+-- \unrestrict o6ETJ699fMZgW088SkR29wZdH109DAl6zq25GDar9wLB7JJdcnbddqtCP4cgJhh
 
 RESET ALL;
