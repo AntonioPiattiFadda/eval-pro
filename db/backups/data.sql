@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict R97NidiHC1Wr5dKNCQgbmgLEWtHNlgSKaHE1k5VGMp02zgV0bmxGfSlmkrqzNCe
+-- \restrict kiZBqhlo2MEl2X9YGB0RKXpPyEqSHQh9uiyszW59zDqp5jdjS6WV8N7B0iedUAh
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12
@@ -51,7 +51,7 @@ COPY "auth"."flow_state" ("id", "user_id", "auth_code", "code_challenge_method",
 
 COPY "auth"."users" ("instance_id", "id", "aud", "role", "email", "encrypted_password", "email_confirmed_at", "invited_at", "confirmation_token", "confirmation_sent_at", "recovery_token", "recovery_sent_at", "email_change_token_new", "email_change", "email_change_sent_at", "last_sign_in_at", "raw_app_meta_data", "raw_user_meta_data", "is_super_admin", "created_at", "updated_at", "phone", "phone_confirmed_at", "phone_change", "phone_change_token", "phone_change_sent_at", "email_change_token_current", "email_change_confirm_status", "banned_until", "reauthentication_token", "reauthentication_sent_at", "is_sso_user", "deleted_at", "is_anonymous") FROM stdin;
 00000000-0000-0000-0000-000000000000	9713d8a7-addb-42bd-948e-5015042e0b36	authenticated	authenticated	milibustosm10@gmail.com	$2a$10$Dp0QqKQ84SFxE9g9Q4adduSUkh7PrzBGS0ys1Dp7xec.mpqBJILUe	2026-04-04 19:46:29.953719+00	2026-04-04 19:46:17.218944+00		\N		\N			\N	2026-04-04 19:46:29.96828+00	{"provider": "email", "providers": ["email"]}	{"email_verified": true}	\N	2026-04-04 19:46:17.13427+00	2026-04-04 19:46:35.987625+00	\N	\N			\N		0	\N		\N	f	\N	f
-00000000-0000-0000-0000-000000000000	f817ca6e-42ba-442c-962e-8ad121686674	authenticated	authenticated	antonio.piattifadda@gmail.com	$2a$10$f7ax7Yk.zFRc.fsLDE7Xwe8RGXX2YIlw91vyUjXOmPFkbNJ8BbkLm	2026-03-28 19:20:18.205545+00	\N		\N		\N			\N	2026-04-26 22:13:46.600002+00	{"provider": "email", "providers": ["email"]}	{"sub": "f817ca6e-42ba-442c-962e-8ad121686674", "email": "antonio.piattifadda@gmail.com", "email_verified": true, "phone_verified": false}	\N	2026-03-28 19:20:18.190743+00	2026-04-28 13:39:42.205696+00	\N	\N			\N		0	\N		\N	f	\N	f
+00000000-0000-0000-0000-000000000000	f817ca6e-42ba-442c-962e-8ad121686674	authenticated	authenticated	antonio.piattifadda@gmail.com	$2a$10$f7ax7Yk.zFRc.fsLDE7Xwe8RGXX2YIlw91vyUjXOmPFkbNJ8BbkLm	2026-03-28 19:20:18.205545+00	\N		\N		\N			\N	2026-12-27 22:31:41.277038+00	{"provider": "email", "providers": ["email"]}	{"sub": "f817ca6e-42ba-442c-962e-8ad121686674", "email": "antonio.piattifadda@gmail.com", "email_verified": true, "phone_verified": false}	\N	2026-03-28 19:20:18.190743+00	2026-12-27 22:31:41.326797+00	\N	\N			\N		0	\N		\N	f	\N	f
 \.
 
 
@@ -87,6 +87,7 @@ COPY "auth"."oauth_clients" ("id", "client_secret_hash", "registration_type", "r
 
 COPY "auth"."sessions" ("id", "user_id", "created_at", "updated_at", "factor_id", "aal", "not_after", "refreshed_at", "user_agent", "ip", "tag", "oauth_client_id", "refresh_token_hmac_key", "refresh_token_counter", "scopes") FROM stdin;
 1f4e99ef-29de-471d-9742-2e0a73af75e6	f817ca6e-42ba-442c-962e-8ad121686674	2026-04-26 22:13:46.600771+00	2026-04-28 13:39:42.210372+00	\N	aal1	\N	2026-04-28 13:39:42.210277	Mozilla/5.0 (iPhone; CPU iPhone OS 18_7_8 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/147.0.7727.99 Mobile/15E148 Safari/604.1	190.224.83.71	\N	\N	\N	\N	\N
+095ac8d5-84ba-4a80-8a02-a6348dae7e94	f817ca6e-42ba-442c-962e-8ad121686674	2026-12-27 22:31:41.277685+00	2026-12-27 22:31:41.277685+00	\N	aal1	\N	\N	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36	200.126.164.93	\N	\N	\N	\N	\N
 573c4557-2ee7-463f-98a4-e21c66b0e2ec	9713d8a7-addb-42bd-948e-5015042e0b36	2026-04-04 19:46:29.968366+00	2026-04-04 19:46:29.968366+00	\N	aal1	\N	\N	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36	181.1.232.44	\N	\N	\N	\N	\N
 033c704a-34e9-445e-bb59-10bc650245b4	f817ca6e-42ba-442c-962e-8ad121686674	2026-04-06 02:40:20.944892+00	2026-04-06 02:40:20.944892+00	\N	aal1	\N	\N	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36	181.1.232.44	\N	\N	\N	\N	\N
 b7e72150-76b5-4f25-8e0e-943cd16317cc	f817ca6e-42ba-442c-962e-8ad121686674	2026-04-11 12:35:20.02581+00	2026-04-11 13:33:23.763232+00	\N	aal1	\N	2026-04-11 13:33:23.763143	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36	181.1.232.44	\N	\N	\N	\N	\N
@@ -106,6 +107,7 @@ b7e72150-76b5-4f25-8e0e-943cd16317cc	2026-04-11 12:35:20.066819+00	2026-04-11 12
 0a406f0c-6dc1-4b1d-a366-fb46faef6bc8	2026-04-26 19:21:57.99707+00	2026-04-26 19:21:57.99707+00	password	1ada3caf-4a18-4c10-b376-000a557db756
 296a9125-feac-4981-99b0-11eda5e2c9ce	2026-04-26 22:12:39.547596+00	2026-04-26 22:12:39.547596+00	password	ee6ecdae-fcdb-4177-a951-c065f8864137
 1f4e99ef-29de-471d-9742-2e0a73af75e6	2026-04-26 22:13:46.620065+00	2026-04-26 22:13:46.620065+00	password	96c9808d-4110-48d4-a89d-46e63f523906
+095ac8d5-84ba-4a80-8a02-a6348dae7e94	2026-12-27 22:31:41.331115+00	2026-12-27 22:31:41.331115+00	password	39f0a20d-ae47-4b14-ad17-d127099ff517
 \.
 
 
@@ -192,6 +194,7 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	67	yaigqmvhf42m	f817ca6e-42ba-442c-962e-8ad121686674	t	2026-04-27 13:39:31.078881+00	2026-04-27 21:04:03.056056+00	55p4t7nflq35	1f4e99ef-29de-471d-9742-2e0a73af75e6
 00000000-0000-0000-0000-000000000000	68	4kbf2q34mtib	f817ca6e-42ba-442c-962e-8ad121686674	t	2026-04-27 21:04:03.073388+00	2026-04-28 13:39:42.171923+00	yaigqmvhf42m	1f4e99ef-29de-471d-9742-2e0a73af75e6
 00000000-0000-0000-0000-000000000000	69	paarexubdto7	f817ca6e-42ba-442c-962e-8ad121686674	f	2026-04-28 13:39:42.195502+00	2026-04-28 13:39:42.195502+00	4kbf2q34mtib	1f4e99ef-29de-471d-9742-2e0a73af75e6
+00000000-0000-0000-0000-000000000000	70	q2eqlhofcsdq	f817ca6e-42ba-442c-962e-8ad121686674	f	2026-12-27 22:31:41.305843+00	2026-12-27 22:31:41.305843+00	\N	095ac8d5-84ba-4a80-8a02-a6348dae7e94
 \.
 
 
@@ -312,6 +315,7 @@ d3165401-5132-4230-8309-64d4e661ec6d	f817ca6e-42ba-442c-962e-8ad121686674	KINESI
 
 COPY "public"."appointments" ("appointment_id", "professional_id", "location_id", "start_at", "end_at", "status", "max_capacity", "booked_by", "created_at", "patient_id", "organization_id") FROM stdin;
 eb8db0e7-2bd6-4558-9f93-4d6c58ca070f	d3165401-5132-4230-8309-64d4e661ec6d	\N	2026-04-04 21:30:00+00	2026-04-04 22:00:00+00	PENDING	\N	f817ca6e-42ba-442c-962e-8ad121686674	2026-04-04 19:46:20.659587+00	b527db45-d275-4d9f-986c-65aca380e1e1	04fc3620-f577-429a-9f1d-e7cd2a5d2192
+09242929-3c7b-49e3-890b-f6ec09031381	d3165401-5132-4230-8309-64d4e661ec6d	\N	2026-12-28 00:00:00+00	2026-12-28 00:30:00+00	PENDING	\N	f817ca6e-42ba-442c-962e-8ad121686674	2026-12-27 23:01:21.986033+00	b527db45-d275-4d9f-986c-65aca380e1e1	04fc3620-f577-429a-9f1d-e7cd2a5d2192
 \.
 
 
@@ -365,6 +369,7 @@ COPY "public"."sessions" ("session_id", "patient_id", "professional_id", "region
 4ce074ee-8fe5-4060-8267-e3cedad08ab8	b527db45-d275-4d9f-986c-65aca380e1e1	d3165401-5132-4230-8309-64d4e661ec6d	\N	\N	\N	2026-04-06 01:42:42.425005+00	04fc3620-f577-429a-9f1d-e7cd2a5d2192	DRAFT	\N
 f846ef67-7eaa-4fee-b154-324252a800f8	b527db45-d275-4d9f-986c-65aca380e1e1	d3165401-5132-4230-8309-64d4e661ec6d	\N	\N	\N	2026-04-06 01:42:58.965077+00	04fc3620-f577-429a-9f1d-e7cd2a5d2192	DRAFT	\N
 fd1af9a6-bed3-4b61-a0ac-ba8497b4abee	b527db45-d275-4d9f-986c-65aca380e1e1	d3165401-5132-4230-8309-64d4e661ec6d	24cf1187-acd5-4a56-83b2-a928f95724c6	ed254455-4f90-47fe-8b9a-f521bb6803af	\N	2026-04-06 01:44:41.496063+00	04fc3620-f577-429a-9f1d-e7cd2a5d2192	DRAFT	eb8db0e7-2bd6-4558-9f93-4d6c58ca070f
+46393287-896b-4c3d-bb79-46d80f00b2a2	b527db45-d275-4d9f-986c-65aca380e1e1	d3165401-5132-4230-8309-64d4e661ec6d	\N	\N	\N	2026-12-27 23:01:29.337971+00	04fc3620-f577-429a-9f1d-e7cd2a5d2192	DRAFT	09242929-3c7b-49e3-890b-f6ec09031381
 \.
 
 
@@ -373,10 +378,13 @@ fd1af9a6-bed3-4b61-a0ac-ba8497b4abee	b527db45-d275-4d9f-986c-65aca380e1e1	d31654
 --
 
 COPY "public"."anamnesis_answers" ("answer_id", "session_id", "question_id", "phase", "answer", "created_at", "organization_id") FROM stdin;
-7a1b3abb-b2e1-40f7-811b-28b5b002c9b3	fd1af9a6-bed3-4b61-a0ac-ba8497b4abee	3ad0d574-3d4e-4507-803b-ebe77fbaaceb	PHASE1	MORNING	2026-04-06 01:44:53.606243+00	04fc3620-f577-429a-9f1d-e7cd2a5d2192
-63908ca2-db4d-4852-a4b8-795099ebb86b	fd1af9a6-bed3-4b61-a0ac-ba8497b4abee	d023273e-2548-43b8-a4df-167015c46b93	PHASE1	STABBING	2026-04-06 01:44:51.356216+00	04fc3620-f577-429a-9f1d-e7cd2a5d2192
 b714a276-fe36-4745-8013-cb5ec0cf3b96	fd1af9a6-bed3-4b61-a0ac-ba8497b4abee	30c85252-c5ba-4c36-99ee-c1824eb0aff8	PHASE1	INTERMITTENT	2026-04-06 01:44:49.558674+00	04fc3620-f577-429a-9f1d-e7cd2a5d2192
-2aefd30e-c0d9-4cdb-920e-acb7a4ab3012	fd1af9a6-bed3-4b61-a0ac-ba8497b4abee	c283e756-ddb6-4936-98c8-e466c9a35d96	PHASE1	SECONDS	2026-04-06 01:44:54.501459+00	04fc3620-f577-429a-9f1d-e7cd2a5d2192
+63908ca2-db4d-4852-a4b8-795099ebb86b	fd1af9a6-bed3-4b61-a0ac-ba8497b4abee	d023273e-2548-43b8-a4df-167015c46b93	PHASE1	SHARP	2026-04-06 01:44:51.356216+00	04fc3620-f577-429a-9f1d-e7cd2a5d2192
+7a1b3abb-b2e1-40f7-811b-28b5b002c9b3	fd1af9a6-bed3-4b61-a0ac-ba8497b4abee	3ad0d574-3d4e-4507-803b-ebe77fbaaceb	PHASE1	NOCTURNAL	2026-04-06 01:44:53.606243+00	04fc3620-f577-429a-9f1d-e7cd2a5d2192
+7e43d1c4-9fd0-45a5-b31c-c5bdc1fb5cdf	f846ef67-7eaa-4fee-b154-324252a800f8	30c85252-c5ba-4c36-99ee-c1824eb0aff8	PHASE1	ALWAYS	2026-12-27 22:59:15.906158+00	04fc3620-f577-429a-9f1d-e7cd2a5d2192
+2ec4372a-b0e2-4444-9cc0-96851f649d11	f846ef67-7eaa-4fee-b154-324252a800f8	d023273e-2548-43b8-a4df-167015c46b93	PHASE1	DULL	2026-12-27 22:59:17.512802+00	04fc3620-f577-429a-9f1d-e7cd2a5d2192
+9038554f-7594-4877-8bab-166ac764910c	f846ef67-7eaa-4fee-b154-324252a800f8	c283e756-ddb6-4936-98c8-e466c9a35d96	PHASE1	SECONDS	2026-12-27 22:59:18.844992+00	04fc3620-f577-429a-9f1d-e7cd2a5d2192
+2aefd30e-c0d9-4cdb-920e-acb7a4ab3012	fd1af9a6-bed3-4b61-a0ac-ba8497b4abee	c283e756-ddb6-4936-98c8-e466c9a35d96	PHASE1	CONSTANT	2026-04-06 01:44:54.501459+00	04fc3620-f577-429a-9f1d-e7cd2a5d2192
 \.
 
 
@@ -479,9 +487,9 @@ COPY "public"."session_derivations" ("derivation_id", "source_session_id", "deri
 COPY "public"."training_plans" ("plan_id", "name", "description", "patient_id", "organization_id", "professional_id", "start_date", "end_date", "deleted_at", "created_at", "is_active") FROM stdin;
 1972e7cd-a0a9-4255-9cd2-50ca33730f59	Test	\N	b527db45-d275-4d9f-986c-65aca380e1e1	04fc3620-f577-429a-9f1d-e7cd2a5d2192	d3165401-5132-4230-8309-64d4e661ec6d	2026-04-11	\N	\N	2026-04-11 13:00:43.368217+00	f
 6171ae66-6e6d-4aeb-bba4-291b5c8d98dd	Rehabilitacion LCA	\N	b527db45-d275-4d9f-986c-65aca380e1e1	04fc3620-f577-429a-9f1d-e7cd2a5d2192	d3165401-5132-4230-8309-64d4e661ec6d	2026-04-27	\N	\N	2026-04-26 19:28:38.062743+00	f
-1a73e3f1-8a76-4702-a07c-e61558ac6302	LCA	\N	b527db45-d275-4d9f-986c-65aca380e1e1	04fc3620-f577-429a-9f1d-e7cd2a5d2192	d3165401-5132-4230-8309-64d4e661ec6d	2026-04-27	\N	\N	2026-04-26 19:40:20.1414+00	f
 2257b7cb-e870-4ba4-99a5-4d110279a1e9	Plan de Fuerza 	\N	1e8cee76-e0ec-43e2-979e-366e308ee856	04fc3620-f577-429a-9f1d-e7cd2a5d2192	d3165401-5132-4230-8309-64d4e661ec6d	2026-04-26	\N	\N	2026-04-26 21:05:01.825362+00	t
 0249f72f-b074-4667-ac3c-744eeae24d37	Plan de Musculacion	\N	b527db45-d275-4d9f-986c-65aca380e1e1	04fc3620-f577-429a-9f1d-e7cd2a5d2192	d3165401-5132-4230-8309-64d4e661ec6d	2026-04-27	\N	\N	2026-04-26 21:58:03.045084+00	t
+1a73e3f1-8a76-4702-a07c-e61558ac6302	LCA	\N	b527db45-d275-4d9f-986c-65aca380e1e1	04fc3620-f577-429a-9f1d-e7cd2a5d2192	d3165401-5132-4230-8309-64d4e661ec6d	2026-04-27	\N	\N	2026-04-26 19:40:20.1414+00	f
 \.
 
 
@@ -527,9 +535,9 @@ a13b731d-94b6-47cf-9247-5438b49ef1cf	\N	\N	1972e7cd-a0a9-4255-9cd2-50ca33730f59	
 c538770a-bced-42af-818b-bce3b4c5c8e9	8a7288a9-aa28-4821-ab04-35bd4b1f9f0c	\N	\N	Dia 2	{1,3}	2	\N	04fc3620-f577-429a-9f1d-e7cd2a5d2192	2026-04-26 19:31:34.188955+00	f
 407145b0-bc78-4da6-8a5c-edcd8d5bd67c	8a7288a9-aa28-4821-ab04-35bd4b1f9f0c	\N	\N	DIa 1	{0,2,4}	1	\N	04fc3620-f577-429a-9f1d-e7cd2a5d2192	2026-04-26 19:31:07.49223+00	f
 008e7a74-4b03-433e-ba37-969d517f9472	\N	\N	6171ae66-6e6d-4aeb-bba4-291b5c8d98dd	Estiramiento	{0}	0	\N	04fc3620-f577-429a-9f1d-e7cd2a5d2192	2026-04-26 19:35:09.71666+00	f
-28b64335-b258-4a78-96f7-ad2971446f16	8918495d-915a-41f3-b95d-c2bc5d9b2fc5	\N	\N	Dia 1	{0,2,4}	0	\N	04fc3620-f577-429a-9f1d-e7cd2a5d2192	2026-04-26 20:56:02.062478+00	f
 616e0ab9-5f9c-44b8-b627-f3789986b551	fa5d0dec-8d4c-4fe6-a793-a672ae577b9f	\N	\N	Dia 1	{0}	0	\N	04fc3620-f577-429a-9f1d-e7cd2a5d2192	2026-04-26 21:05:28.540363+00	t
 74e16c18-213f-4a70-82cf-68462db714d9	d7a0fc2b-b47c-4580-9d9e-33ecff2793dd	\N	\N	Dia 1	{0,2,4}	0	\N	04fc3620-f577-429a-9f1d-e7cd2a5d2192	2026-04-26 21:58:48.415676+00	t
+28b64335-b258-4a78-96f7-ad2971446f16	8918495d-915a-41f3-b95d-c2bc5d9b2fc5	\N	\N	Dia 1	{0,2,4}	0	\N	04fc3620-f577-429a-9f1d-e7cd2a5d2192	2026-04-26 20:56:02.062478+00	f
 \.
 
 
@@ -571,7 +579,15 @@ COPY "public"."weekly_availability" ("id", "professional_id", "location_id", "da
 -- Data for Name: buckets; Type: TABLE DATA; Schema: storage; Owner: supabase_storage_admin
 --
 
-COPY "storage"."buckets" ("id", "name", "owner", "created_at", "updated_at", "public", "avif_autodetection", "file_size_limit", "allowed_mime_types", "owner_id", "type") FROM stdin;
+COPY "storage"."buckets" ("id", "name", "owner", "created_at", "updated_at", "public", "avif_autodetection", "file_size_limit", "allowed_mime_types", "owner_id", "type", "versioning_status", "lifecycle_configuration", "lifecycle_configuration_generation") FROM stdin;
+\.
+
+
+--
+-- Data for Name: bucket_lifecycle_states; Type: TABLE DATA; Schema: storage; Owner: supabase_storage_admin
+--
+
+COPY "storage"."bucket_lifecycle_states" ("bucket_id", "generation", "next_run_at", "claim_id", "claim_until", "continuation", "last_started_at", "last_completed_at", "last_success_at", "last_result", "failure_count", "last_error", "updated_at") FROM stdin;
 \.
 
 
@@ -584,10 +600,18 @@ COPY "storage"."buckets_analytics" ("name", "type", "format", "created_at", "upd
 
 
 --
+-- Data for Name: lifecycle_abandoned_artifacts; Type: TABLE DATA; Schema: storage; Owner: supabase_storage_admin
+--
+
+COPY "storage"."lifecycle_abandoned_artifacts" ("bucket_id", "key", "name", "version", "attempted_at") FROM stdin;
+\.
+
+
+--
 -- Data for Name: objects; Type: TABLE DATA; Schema: storage; Owner: supabase_storage_admin
 --
 
-COPY "storage"."objects" ("id", "bucket_id", "name", "owner", "created_at", "updated_at", "last_accessed_at", "metadata", "version", "owner_id", "user_metadata") FROM stdin;
+COPY "storage"."objects" ("id", "bucket_id", "name", "owner", "created_at", "updated_at", "last_accessed_at", "metadata", "version", "owner_id", "user_metadata", "archived_at", "is_delete_marker", "is_versioned") FROM stdin;
 \.
 
 
@@ -611,13 +635,13 @@ COPY "storage"."s3_multipart_uploads_parts" ("id", "upload_id", "size", "part_nu
 -- Name: refresh_tokens_id_seq; Type: SEQUENCE SET; Schema: auth; Owner: supabase_auth_admin
 --
 
-SELECT pg_catalog.setval('"auth"."refresh_tokens_id_seq"', 69, true);
+SELECT pg_catalog.setval('"auth"."refresh_tokens_id_seq"', 70, true);
 
 
 --
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict R97NidiHC1Wr5dKNCQgbmgLEWtHNlgSKaHE1k5VGMp02zgV0bmxGfSlmkrqzNCe
+-- \unrestrict kiZBqhlo2MEl2X9YGB0RKXpPyEqSHQh9uiyszW59zDqp5jdjS6WV8N7B0iedUAh
 
 RESET ALL;
